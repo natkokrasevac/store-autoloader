@@ -1,0 +1,6 @@
+store/build/
+Store_Autoloader_v*.elf
+Store_Autoloader_Restore.elf
+*.o
+*.tmp
+.DS_Store

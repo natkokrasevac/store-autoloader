@@ -1,0 +1,3 @@
+[submodule "upstream"]
+	path = ps5-webkit-autoloader
+	url = https://github.com/itsPLK/ps5-webkit-autoloader.git
